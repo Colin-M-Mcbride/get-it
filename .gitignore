@@ -1,0 +1,7 @@
+# Godot cache (rebuilt on open)
+.godot/
+# Exports
+/build/
+*.x86_64
+*.exe
+*.pck
